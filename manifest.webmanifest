@@ -1,0 +1,18 @@
+{
+  "name": "Ficha Pediátrica — Percentiles OMS/CDC y Signos Vitales",
+  "short_name": "Ficha Pediátrica",
+  "description": "Generador de ficha de identificación pediátrica con percentiles OMS/CDC, Z-Score, peso ideal y signos vitales de referencia.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f4c5c",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
